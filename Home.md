@@ -1,1 +1,4 @@
-Welcome to the dashboard wiki!
+# Welcome to the dashboard wiki!
+
+
+# Getting Started
