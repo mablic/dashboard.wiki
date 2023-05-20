@@ -1,11 +1,9 @@
-# Prerequisites
-
-## Python
+# Python
 * Django: https://www.djangoproject.com/
 * For packages information, please see the requirements.txt file from the code page
 
-## MongoDB
+# MongoDB
 * https://www.mongodb.com/
 
-## Bootstrap
+# Bootstrap
 * https://getbootstrap.com/
