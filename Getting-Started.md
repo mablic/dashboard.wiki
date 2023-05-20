@@ -1,4 +1,10 @@
 # Prerequisites
 
-List the software and tools users need to have installed before getting started
-Include any specific versions or configurations required
+## Python
+* Django: https://www.djangoproject.com/
+
+## MongoDB
+* https://www.mongodb.com/
+
+## Bootstrap
+* https://getbootstrap.com/
